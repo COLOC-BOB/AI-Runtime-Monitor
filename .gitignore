@@ -1,0 +1,78 @@
+# AI Runtime Monitor - .gitignore
+
+# Env et secrets (ne jamais commiter de clés)
+.env
+.env.*
+!.env.example
+*.env.local
+frontend/.env
+frontend/.env.local
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+
+# Build artifacts
+dist/
+build/
+bin/
+obj/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+ENV/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.vercel/
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE / Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Logs and databases
+*.log
+*.dump
+*.sql
+*.sql.backup
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Temporary files
+tmp/
+temp/
+.cache/
+.temp/
+.tmp/
+.cmd.txt
+
+# Internal development documentation (LOT phases, reports) — not for public repo
+docs/internal_dev/
